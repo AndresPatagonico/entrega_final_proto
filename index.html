@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Descripcion de la pagina HTML, entre 140 a 160 caracteres. -->
+    <meta name="description" content="myHotel rodeado de naturaleza única, ubicado a 5 km del centro de Ushuaia, conocido por ser la ciudad del fin del mundo.">
+    <!-- Hasta 10 palabras claves referente al sitio web -->
+    <meta name="keywords" content="Hotel Ushuaia, alojamiento Tierra del Fuego, habitaciones modernas, spa, piscina, turismo Ushuaia, reservas online, fin del mundo">
+
+    <!--Fontawesome-->
+    <!-- https://fontawesome.com/ -->
+    <!-- Para los iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/estilos.css">
+    <title>myHotel | Inicio</title>
+</head>
+<body>
+    <header>
+        <!-- Nav Seccion de navegacion -->
+        <div class="container-fluid"> <!-- ocupa siempre el 100% del ancho disponible sin importar el tamaño de la pantalla. -->
+            <div class="row">
+                <div class="col-12">
+                    <nav class="navbar navbar-expand-lg ">
+                        <div class="container-fluid">
+                            <a class="navbar-brand" href="index.html"><p class="logo"> myHotel</p></a>
+                            <div class="menu-interactivo">
+                                <!--div class="menu_hamburguesa">
+                                    <i class="fa-solid fa-bars" style="color: rgb(0, 255, 255);"></i>
+                                </div-->
+                                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                                    <span class="navbar-toggler-icon"></span>
+                                </button>
+                                <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+                                    <ul class="navbar-nav mb-2 mb-lg-0">
+                                        <li class="nav-item">
+                                            <a class="nav-link active activo" aria-current="page" href="index.html">Inicio</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" href="pages/nosotros.html">Nosotros</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" href="pages/habitaciones.html">Habitaciones</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" href="pages/servicios.html">Servicios</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" href="pages/reservas.html">Reservas</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- main = Contenido principal -->
+    <main class="flex-fill">
+        <!-- Carrusel Banner -->
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+            <div class="carousel-inner">
+                <!-- Imagen 1 -->
+                <div class="carousel-item active">
+                    <picture><img src="assets/img/carrusel_bs/Hotel_Vista_Aerea_HD.webp" class="d-block w-100 hero-img" alt="Hotel vista aerea" loading="eager"></picture>
+                    <div class="overlay">
+                        <div class="carousel-caption text-warning">
+                            <h1 class="fw-bold">myHotel</h1>
+                            <h2 class="fw-bold">Te da la bienvenida</h2>
+                            <h3 class="lead d-none d-md-block">Disfrutá de una experiencia única</h3>
+                            <a href="pages/reservas.html" class="btn btn-reservar">Reservar ahora</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen 2 -->
+                <div class="carousel-item">
+                    <picture><img src="assets/img/carrusel_bs/hotel_piscina_noche.jpg" class="d-block w-100 hero-img" alt="Piscina de noche"></picture>
+                    <div class="overlay">
+                        <div class="carousel-caption text-warning">
+                            <h2 class="fw-bold">Confort</h2>
+                            <h3 class="lead d-none d-md-block">Habitaciones modernas y cómodas</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen 3 -->
+                <div class="carousel-item">
+                    <picture><img src="assets/img/carrusel_bs/hotel_vista_aerea_2.jpg" class="d-block w-100 hero-img" alt="Segunda vista aerea"></picture>
+                    <div class="overlay">
+                        <div class="carousel-caption text-warning">
+                            <h2 class="fw-bold">Naturaleza</h2>
+                            <h3 class="lead d-none d-md-block">Rodeado de paisajes increíbles</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen 4 -->
+                <div class="carousel-item">
+                    <picture><img src="assets/img/carrusel_bs/hotel_vista_aerea_3.jpg" class="d-block w-100 hero-img" alt="Tercera vista aerea"></picture>
+                    <div class="overlay">
+                        <div class="carousel-caption text-warning">
+                            <h2 class="fw-bold">Relax</h2>
+                            <h3 class="lead d-none d-md-block">Spa, pileta y mucho más</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controles -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+        <!--div class="contenido">
+            <div class="container mt-5">
+                <h3> Postales de Ushuaia </h3>
+                <div class="carrusel_animacion">
+                    <div class="carrusel_animacion-inner">
+                        <img src="assets/img/carrusel/Glaciar_Martial_aereo.jpg" alt="Glaciar Martial aereo">
+                        <img src="assets/img/carrusel/Lago_Escondido.jpg" alt="Lago Escondido">
+                        <img src="assets/img/carrusel/Lago_Fagnano.jpg" alt="Lago Fagnano">
+                        <img src="assets/img/carrusel/Glaciar_Martial.jpg" alt="Glaciar Martial">
+                        <img src="assets/img/carrusel/Glaciar_Martial_2.jpg" alt="Glaciar Martial 2">
+                    </div>
+                </div>
+            </div>
+        </div-->
+
+    <!--main class="flex-fill"-->
+
+        <!-- SECCIÓN SERVICIOS -->
+        <section id="servicios" class="container my-5">
+            <h4 class="text-center mb-4">Servicios</h4>
+            <div class="row align-items-center seccion-flex">
+            
+                <!-- Carrusel a la izquierda -->
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <div id="i_carrusel_servicios" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#i_carrusel_servicios" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#i_carrusel_servicios" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#i_carrusel_servicios" data-bs-slide-to="2"></button>
+                            <button type="button" data-bs-target="#i_carrusel_servicios" data-bs-slide-to="3"></button>
+                        </div>
+
+                        <div class="carousel-inner rounded shadow">
+                            <div class="carousel-item active">
+                                <img src="assets/img/servicios/spa.jpg" class="d-block w-100" alt="Spa">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/img/servicios/hidroterapia.jpg" class="d-block w-100" alt="Gimnasio">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/img/servicios/piscina_climatizada.jpg" class="d-block w-100" alt="Piscina">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/img/servicios/spa-tratamientos_faciales.webp" class="d-block w-100" alt="Spa tratamientos Faciales">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Texto a la derecha -->
+                <div class="col-md-6 text-center text-md-start seccion-texto">
+                    <div class="contenido">
+                        <h5>SPA myHotel</h5>
+                        <p>
+                            A pasos de las habitaciones y con vistas inigualables al lago, el Spa myHotel ofrece un espacio integral para tu bienestar.
+                            Contamos con gimnasio, hidromasajes, sauna seco y de vapor, y tratamientos con productos naturales de la Patagonia.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN HABITACIONES -->
+        <section id="habitaciones" class="container my-5">
+            <h4 class="text-center mb-4">Habitaciones</h4>
+
+            <div class="row align-items-center flex-column-reverse flex-md-row seccion-flex">
+                <!-- Texto a la izquierda -->
+                <div class="col-md-6 text-center text-md-start seccion-texto">
+                    <div class="contenido">
+                        <h5>Confort y elegancia</h5>
+                        <p>
+                            Nuestras habitaciones combinan diseño patagónico y confort moderno. 
+                            Disfrutá de vistas únicas al Canal de Beagle, la Bahía de Ushuaia, el Valle de Andorra, las cadenas montañosas y la Reserva Natural Cerro Alarkén.
+                            Cuenta con 131 habitaciones decoradas con materiales provenientes de distintas regiones de la Argentina, y maderas aromáticas.
+                            Amplios espacios y todas las comodidades para una estadía inolvidable.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Carrusel a la derecha -->
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <div id="i_carrusel_habitaciones" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#i_carrusel_habitaciones" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#i_carrusel_habitaciones" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#i_carrusel_habitaciones" data-bs-slide-to="2"></button>
+                            <button type="button" data-bs-target="#i_carrusel_habitaciones" data-bs-slide-to="3"></button>
+                            <button type="button" data-bs-target="#i_carrusel_habitaciones" data-bs-slide-to="4"></button>
+                            <button type="button" data-bs-target="#i_carrusel_habitaciones" data-bs-slide-to="5"></button>
+                        </div>
+
+                        <div class="carousel-inner rounded shadow">
+                            <div class="carousel-item active">
+                                <img src="assets/img/habitacion/habitacion_1.jpg" class="d-block w-100" alt="Habitación 1">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/img/habitacion/habitacion_2.jpg" class="d-block w-100" alt="Habitación 2">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/img/habitacion/habitacion_3.jpg" class="d-block w-100" alt="Habitación 3">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/img/habitacion/habitacion_4.jpg" class="d-block w-100" alt="Habitación 4">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/img/habitacion/habitacion_5.jpg" class="d-block w-100" alt="Habitación 5">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/img/habitacion/habitacion_6.jpg" class="d-block w-100" alt="Habitación 6">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row gy-4">
+            <!-- Contacto -->
+            <div class="col-12 col-md-6">
+                <h5>CONTACTO</h5>
+                <p><i class="fas fa-map-marker-alt me-2"></i>Cerro Alarkén N° 1, Acceso por Av, Héroes de Malvinas 2617, V9410 Ushuaia, Tierra del Fuego, Argentina</p>
+                <p><i class="fas fa-phone me-2"></i>Ushuaia +54 (2901) 44 2900</p>
+                <p><i class="fab fa-whatsapp me-2"></i>Ushuaia +54 (2901) 44 2901 (Solo mensajes)</p>
+                <p><i class="fas fa-envelope me-2"></i>info@email.com.ar</p>
+
+                <!-- Redes sociales -->
+                <div class="social-icons mt-3">
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-square-instagram"></i></a>
+                    <a href="#"><i class="fab fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            
+            <!-- Newsletter -->
+            <div class="col-12 col-md-6 newsletter">
+                <h5>NEWSLETTER</h5>
+                <p>Recibí novedades, promociones y más en tu correo.</p>
+                <input type="email" placeholder="Tu e-mail">
+                <button>ENVIAR</button>
+            </div>
+
+        </div>
+    </footer>
+
+    <div class="footer-bottom">
+        <p>myHotel - 2025 v.4.0.0 | Andres Proto</p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
+<!--
+1. Codigo ordenado, tabulado, comentado. OK
+2. Enlaces (no rotos). OK
+3. 5 vistas textos, 5 vistas moviles. -.-
+4. Orden de archivos. OK
+-->

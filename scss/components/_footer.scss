@@ -1,0 +1,50 @@
+@use 'sass:map';
+@use '../utilities/maps';
+
+/**********/
+/* FOOTER */
+/**********/
+footer {
+    background-color: map.get(maps.$colores,color-fondo-footer);
+    color: map.get(maps.$colores,color-letra-boton-enviar);
+    padding: 40px 0;
+    font-family:Open Sans, sans-serif !important;
+}
+
+.newsletter input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+}
+
+.newsletter button {
+    background-color: map.get(maps.$colores,color-secundario);
+    color: map.get(maps.$colores,color-letra-boton-enviar);
+    padding: 10px 20px;
+    border: none;
+    margin-top: 10px;
+    width: 100%;
+    font-weight: bold; /* Texto en negrita */
+
+    &:hover {
+        color: map.get(maps.$colores,color-letra-cabecera-puntero); /* al pasar el mouse */
+    }
+}
+
+.social-icons a {
+    color: map.get(maps.$colores,color-letra-boton-enviar);
+    margin-right: 10px;
+    font-size: 18px;
+    padding: 8px 10px;
+    background-color: #666;
+    display: inline-block;
+}
+
+.footer-bottom {
+    background-color: map.get(maps.$colores,color-fondo-footer-secundario);
+    color: map.get(maps.$colores,color-letra-boton-enviar);
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+}

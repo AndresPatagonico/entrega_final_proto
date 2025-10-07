@@ -1,0 +1,79 @@
+@use 'sass:map';
+@use '../utilities/maps';
+@use '../utilities/mixins';
+
+/*************/
+/* SERVICIOS */
+/*************/
+// Seccion de banner
+.sub-imagen-servicios {
+    position: relative;
+    height: 200px;
+
+    // Fondo con degradado sobre la imagen
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0)), // de oscuro a transparente
+    url('../../assets/img/servicios/spa_banner.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    // El mixins.flex sustituye display: flex; align-items: center; justify-content: center; text-align: center;
+    @include mixins.flex(flex,none,center,center,center);
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.15);
+    }
+
+    h1 {
+        color: map.get(maps.$colores, color-secundario);
+        margin-top: 20px; /* Empuja el texto hacia abajo */
+        font-size: 40px;
+        font-weight: bold;
+        font-family:Open Sans, sans-serif !important;
+        // El mixins.flex sustituye display: flex; align-items: center; justify-content: center; text-align: center;
+        @include mixins.flex(flex,none,none,center,center);
+    }
+}
+
+.container.my-4 {
+    .row {
+        min-height: calc(100vh - 490px); // Resta la altura del footer
+        box-sizing: border-box;
+        padding-bottom: 20px; // Espacio opcional antes del footer
+
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            margin-top: 20px; // Las tarjetas se mueven mas hacia abajo
+
+            // Efecto hover
+            &:hover {
+                transform: translateY(-10px);    // Se eleva y crece
+                box-shadow: 0px 5px 15px rgba(0,0,0,0.2);   // Efecto de sombra
+            }
+
+            // Negrita y color del título
+            .card-title {
+                font-weight: bold !important; // Negrita forzada
+                color: map.get(maps.$colores, color-secundario);
+                margin-top: 10px; // Ajusta el valor según necesites
+                top: 50px; // o el valor que necesites
+            }
+
+            // Texto centrado
+            .card-body {
+                text-align: center;
+            }
+
+            // Todas las imágenes con misma altura
+            .card-img-top {
+                height: 200px;       // Una de las imagenes es mas chica quee las demas, con esto quedan a la misma altura
+                object-fit: cover;   // Recorte sin deformar
+                border-radius: 0.5rem 0.5rem 0 0;
+            }
+        }
+    }
+}
